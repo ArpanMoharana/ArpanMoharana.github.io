@@ -879,6 +879,10 @@ body::before {
     padding: 26px;
 }
 
+#projects .project-card + .project-card {
+    margin-top: 2rem;
+}
+
 .project-header {
     display: flex;
 
@@ -961,6 +965,47 @@ body::before {
     overflow: hidden;
 
     background: #111722;
+}
+
+.project-dashboard-gallery {
+    display: grid;
+
+    align-content: start;
+
+    gap: 12px;
+}
+
+.project-dashboard-shot {
+    overflow: hidden;
+
+    margin: 0;
+
+    border:
+        1px solid rgba(120, 130, 160, 0.15);
+
+    border-radius: 12px;
+
+    background: #111722;
+}
+
+.project-dashboard-shot img {
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+    object-position: center top;
+}
+
+.project-dashboard-shot figcaption {
+    padding: 8px 11px;
+
+    border-top:
+        1px solid rgba(120, 130, 150, 0.1);
+
+    color: #aeb5c2;
+
+    font-size: 0.65rem;
 }
 
 .preview-top {
@@ -1084,6 +1129,16 @@ body::before {
     line-height: 1.75;
 
     margin-bottom: 16px;
+}
+
+.project-description > .project-data-note {
+    color: #737d8d;
+
+    font-size: 0.72rem;
+
+    font-style: italic;
+
+    margin-top: -5px;
 }
 
 .project-tags {

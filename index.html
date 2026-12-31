@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Arpan Kumar Moharana — AI/ML, Data Science and Generative AI portfolio.">
-    <meta name="keywords" content="Arpan Kumar Moharana, AI ML, Machine Learning, Data Science, Generative AI, Python, RAG, Brain Tumor Segmentation">
+    <meta name="description" content="Arpan Kumar Moharana's portfolio of AI/ML, data science, and customer analytics projects built with Python, SQL Server, and Power BI.">
+    <meta name="keywords" content="Arpan Kumar Moharana, AI ML, Machine Learning, Data Science, Generative AI, Python, RAG, Brain Tumor Segmentation, SQL Server, Power BI, Customer Analytics, RFM Analysis, Customer Segmentation, Churn Analysis">
     <meta name="author" content="Arpan Kumar Moharana">
     <title>Arpan Kumar Moharana | AI/ML & GenAI</title>
     <link rel="stylesheet" href="style.css">
@@ -158,8 +158,14 @@
                 <div class="skill-pill"><span class="skill-symbol">DP</span>Data Preprocessing</div>
                 <div class="skill-pill"><span class="skill-symbol python-symbol">Py</span>Python</div>
                 <div class="skill-pill"><span class="skill-symbol sql-symbol">DB</span>SQL</div>
+                <div class="skill-pill"><span class="skill-symbol sql-symbol">SS</span>SQL Server</div>
                 <div class="skill-pill"><span class="skill-symbol r-symbol">R</span>R</div>
                 <div class="skill-pill"><span class="skill-symbol">PD</span>Pandas</div>
+                <div class="skill-pill"><span class="skill-symbol">JN</span>Jupyter Notebook</div>
+                <div class="skill-pill"><span class="skill-symbol">BI</span>Power BI</div>
+                <div class="skill-pill"><span class="skill-symbol">RFM</span>RFM Analysis</div>
+                <div class="skill-pill"><span class="skill-symbol">CS</span>Customer Segmentation</div>
+                <div class="skill-pill"><span class="skill-symbol">CH</span>Churn Analysis</div>
                 <div class="skill-pill"><span class="skill-symbol">NP</span>NumPy</div>
                 <div class="skill-pill"><span class="skill-symbol">MB</span>Matplotlib</div>
                 <div class="skill-pill"><span class="skill-symbol">SB</span>Seaborn</div>
@@ -197,7 +203,7 @@
         <section id="projects" class="section">
 
             <!-- PROJECT 1: Brain Tumor -->
-            <div class="section-card project-card" style="margin-bottom: 2rem;">
+            <div class="section-card project-card">
                 <div class="project-header">
                     <div class="section-title">
                         <div class="section-icon star-icon">☆</div>
@@ -304,6 +310,70 @@
                             <div><strong>100+</strong><small>Document Chunks</small></div>
                             <div><strong>Hit@K</strong><small>Retrieval Evaluation</small></div>
                             <div><strong>MRR</strong><small>Retrieval Evaluation</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 3: Customer Analytics -->
+            <div class="section-card project-card">
+                <div class="project-header">
+                    <div class="section-title">
+                        <div class="section-icon star-icon">☆</div>
+                        <div>
+                            <h2>Customer Analytics Dashboard</h2>
+                            <p>Retail RFM Segmentation &amp; Churn Analysis</p>
+                        </div>
+                    </div>
+                    <a href="https://github.com/ArpanMoharana/ikea-customer-analytics" target="_blank" rel="noopener" class="view-project-button">
+                        View on GitHub <span>→</span>
+                    </a>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-dashboard-gallery">
+                        <figure class="project-dashboard-shot">
+                            <img src="assets/customer-analytics-overview.png" alt="Power BI customer analytics overview with Revenue bookmark selected">
+                            <figcaption>Overview · Revenue bookmark</figcaption>
+                        </figure>
+                        <figure class="project-dashboard-shot">
+                            <img src="assets/customer-analytics-rfm.png" alt="Power BI RFM analysis page with segment performance table and customer value chart">
+                            <figcaption>RFM Analysis · Segment bookmark</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="project-description">
+                        <p>
+                            An end-to-end analytics pipeline built from the UCI Online Retail II transactions.
+                            SQL Server and SSMS combine, validate, and deduplicate the source data; Python and
+                            pandas calculate <strong>Recency, Frequency, and Monetary (RFM)</strong> scores,
+                            customer segments, and a 90-day inactivity flag; Power BI turns the results into an
+                            interactive two-page report.
+                        </p>
+                        <p>
+                            Power BI bookmarks switch the Overview between <strong>Revenue</strong> and
+                            <strong>Customers</strong>, and the RFM page between <strong>Segment</strong> and
+                            <strong>Country</strong> views. Seven slicers filter the report by month, day,
+                            quarter, year, country, segment, and churn status.
+                        </p>
+                        <p class="project-data-note">
+                            The IKEA-themed visuals are a design choice, not IKEA business data or an endorsement.
+                        </p>
+                        <div class="project-tags">
+                            <span>SQL Server</span>
+                            <span>SSMS</span>
+                            <span>Python</span>
+                            <span>pandas</span>
+                            <span>Jupyter</span>
+                            <span>Power BI</span>
+                            <span>RFM Analysis</span>
+                            <span>Customer Segmentation</span>
+                            <span>Churn Analysis</span>
+                        </div>
+                        <div class="project-highlights">
+                            <div><strong>2</strong><small>Report Pages</small></div>
+                            <div><strong>6</strong><small>RFM Segments</small></div>
+                            <div><strong>7</strong><small>Interactive Slicers</small></div>
                         </div>
                     </div>
                 </div>
