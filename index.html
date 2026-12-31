@@ -572,7 +572,19 @@
 
 <div class="contact-buttons">
     <a href="mailto:arpkumo4@gmail.com" class="primary-button">Send Email →</a>
-    <span class="email-display">arpkumo4@gmail.com</span>
+    <div class="email-copy-control">
+        <div class="email-copy-row">
+            <span class="email-display">arpkumo4@gmail.com</span>
+            <button type="button" class="secondary-button copy-email-button" aria-label="Copy email address">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="8" y="8" width="12" height="12" rx="2"></rect>
+                    <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
+                </svg>
+                <span class="copy-email-label">Copy</span>
+            </button>
+        </div>
+        <span class="email-copy-status" role="status" aria-live="polite"></span>
+    </div>
     <a href="https://www.linkedin.com/in/arpan-kumar-moharana" target="_blank" rel="noopener noreferrer" class="secondary-button">LinkedIn →</a>
     <a href="https://github.com/ArpanMoharana" target="_blank" rel="noopener noreferrer" class="secondary-button">GitHub →</a>
 </div>
