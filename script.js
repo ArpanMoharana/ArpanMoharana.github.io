@@ -43,6 +43,7 @@ if (copyEmailButton && copyEmailLabel && emailDisplay && copyEmailStatus) {
 
     copyEmailButton.addEventListener('click', async () => {
         window.clearTimeout(resetCopyLabelTimeout);
+        copyEmailStatus.textContent = '';
 
         if (!navigator.clipboard || typeof navigator.clipboard.writeText !== 'function') {
             copyEmailStatus.textContent = 'Clipboard access is unavailable. Select the address to copy it.';
@@ -58,6 +59,7 @@ if (copyEmailButton && copyEmailLabel && emailDisplay && copyEmailStatus) {
             resetCopyLabelTimeout = window.setTimeout(() => {
                 copyEmailLabel.textContent = 'Copy';
                 copyEmailButton.classList.remove('is-copied');
+                copyEmailStatus.textContent = '';
             }, 1800);
         } catch (error) {
             copyEmailButton.classList.remove('is-copied');
