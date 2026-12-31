@@ -1,12 +1,15 @@
 # Third-party asset notices
 
-## Brain tumor segmentation visual results
+## Brain tumor project visual assets
 
-The image `assets/brain-tumor-visual-results.png` is reproduced from the [Hybrid CNN–GNN with Automated SAM Refinement for Brain Tumor Segmentation project](https://github.com/ArpanMoharana/Hybrid-CNN-GNN-with-SAM-for-Brain-Tumor-Segmentation), file `Visual Output/visual.png`.
+These images are reproduced without modification from the [Hybrid CNN–GNN with Automated SAM Refinement for Brain Tumor Segmentation project](https://github.com/ArpanMoharana/Hybrid-CNN-GNN-with-SAM-for-Brain-Tumor-Segmentation):
 
-Project authors listed by the source repository: Arpan Kumar Moharana, Sarthak Mudholkar, and Abhay Nagote.
+- `assets/brain-tumor-pipeline.png` — [Visual Output/pipeline.png](https://github.com/ArpanMoharana/Hybrid-CNN-GNN-with-SAM-for-Brain-Tumor-Segmentation/blob/b987c9d5e95ed54eafe420c01af2b250c0f70d5e/Visual%20Output/pipeline.png)
+- `assets/brain-tumor-models.png` — [Visual Output/DETAILED ALL MODELS.png](https://github.com/ArpanMoharana/Hybrid-CNN-GNN-with-SAM-for-Brain-Tumor-Segmentation/blob/b987c9d5e95ed54eafe420c01af2b250c0f70d5e/Visual%20Output/DETAILED%20ALL%20MODELS.png)
 
-The source repository distributes this asset under the MIT License:
+Project contributors listed by the source repository: Arpan Kumar Moharana, Sarthak Mudholkar, and Abhay Nagote.
+
+The source repository distributes these assets under the MIT License:
 
 ```text
 MIT License
