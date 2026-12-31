@@ -967,6 +967,131 @@ body::before {
     background: #111722;
 }
 
+.project-image-preview {
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: 0;
+}
+
+.project-image-preview img {
+    width: 100%;
+    height: auto;
+}
+
+.project-image-preview figcaption {
+    padding: 9px 12px;
+
+    border-top:
+        1px solid rgba(120, 130, 150, 0.1);
+
+    color: #aeb5c2;
+
+    font-size: 0.65rem;
+}
+
+.project-image-preview figcaption a {
+    color: #b897ff;
+
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.rag-architecture-content {
+    display: grid;
+
+    gap: 10px;
+
+    padding: 16px;
+}
+
+.architecture-kicker {
+    color: #a487ff;
+
+    font-size: 0.58rem;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+}
+
+.architecture-stage {
+    color: #8993a3;
+
+    font-size: 0.55rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+}
+
+.architecture-flow {
+    display: grid;
+
+    gap: 3px;
+}
+
+.architecture-node {
+    display: grid;
+
+    gap: 2px;
+
+    padding: 8px 10px;
+
+    border:
+        1px solid rgba(120, 130, 160, 0.16);
+
+    border-radius: 7px;
+
+    background: rgba(20, 26, 37, 0.82);
+}
+
+.architecture-node strong {
+    color: #dfe4ed;
+
+    font-size: 0.68rem;
+}
+
+.architecture-node small {
+    color: #8993a3;
+
+    font-size: 0.57rem;
+}
+
+.architecture-arrow {
+    color: #a487ff;
+
+    font-size: 0.72rem;
+    font-weight: 800;
+    line-height: 1;
+
+    text-align: center;
+}
+
+.architecture-evaluation {
+    display: grid;
+
+    gap: 3px;
+
+    padding: 9px 10px;
+
+    border:
+        1px solid rgba(105, 160, 255, 0.2);
+
+    border-radius: 7px;
+
+    background: rgba(50, 90, 160, 0.1);
+}
+
+.architecture-evaluation strong {
+    color: #b9caff;
+
+    font-size: 0.62rem;
+}
+
+.architecture-evaluation span {
+    color: #8993a3;
+
+    font-size: 0.57rem;
+}
+
 .project-dashboard-gallery {
     display: grid;
 
@@ -1035,87 +1160,6 @@ body::before {
 
     background: #5b6474;
 }
-
-.preview-content {
-    padding: 18px;
-}
-
-.fake-title {
-    color: #dfe4ed;
-
-    font-size: 0.78rem;
-
-    font-weight: 700;
-
-    margin-bottom: 14px;
-}
-
-.fake-search {
-    padding: 9px 11px;
-
-    border:
-        1px solid rgba(120, 130, 150, 0.13);
-
-    border-radius: 7px;
-
-    color: #697385;
-
-    font-size: 0.62rem;
-
-    background: #0d121a;
-}
-
-.fake-blocks {
-    display: flex;
-
-    gap: 7px;
-
-    margin-top: 14px;
-}
-
-.fake-blocks div {
-    height: 34px;
-
-    flex: 1;
-
-    border:
-        1px solid rgba(120, 100, 230, 0.12);
-
-    border-radius: 6px;
-
-    background:
-        linear-gradient(
-            135deg,
-            rgba(105, 70, 220, 0.15),
-            rgba(60, 110, 220, 0.1)
-        );
-}
-
-.fake-answer {
-    display: flex;
-
-    gap: 9px;
-
-    margin-top: 16px;
-
-    padding: 9px;
-
-    border:
-        1px solid rgba(110, 85, 210, 0.18);
-
-    border-radius: 7px;
-
-    color: #8f98a8;
-
-    font-size: 0.63rem;
-}
-
-.fake-answer span {
-    color: #9c78ff;
-
-    font-weight: 800;
-}
-
 
 /* =========================
    PROJECT DESCRIPTION

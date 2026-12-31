@@ -218,22 +218,13 @@
                 </div>
 
                 <div class="project-body">
-                    <div class="project-preview">
-                        <div class="preview-top">
-                            <span class="preview-dot"></span>
-                            <span class="preview-dot"></span>
-                            <span class="preview-dot"></span>
-                        </div>
-                        <div class="preview-content">
-                            <div class="fake-title">Brain Tumor Segmentation</div>
-                            <div class="fake-search">MRI Input — FLAIR · T1 · T1ce · T2</div>
-                            <div class="fake-blocks"><div></div><div></div><div></div></div>
-                            <div class="fake-answer">
-                                <span>AI</span>
-                                <div>Tumor mask predicted with 0.85 Dice Score.</div>
-                            </div>
-                        </div>
-                    </div>
+                    <figure class="project-preview project-image-preview">
+                        <img src="assets/brain-tumor-visual-results.png" alt="Brain MRI segmentation results showing FLAIR input, ground truth, U-Net plus GNN prediction, SAM refinement, and final segmentation">
+                        <figcaption>
+                            Segmentation results ·
+                            <a href="https://github.com/ArpanMoharana/ArpanMoharana.github.io/blob/main/THIRD_PARTY_NOTICES.md#brain-tumor-visual-results" target="_blank" rel="noopener">Source and MIT notice</a>
+                        </figcaption>
+                    </figure>
 
                     <div class="project-description">
                         <p>
@@ -241,6 +232,9 @@
                             Graph Neural Networks for spatial relationship modeling, and SAM for boundary
                             refinement on multi-modal MRI data from the BraTS dataset.
                             <strong> Submitted to Springer Nature — Under Review.</strong>
+                        </p>
+                        <p class="project-data-note">
+                            Team project with Sarthak Mudholkar and Abhay Nagote.
                         </p>
                         <div class="project-tags">
                             <span>PyTorch</span>
@@ -275,28 +269,67 @@
                 </div>
 
                 <div class="project-body">
-                    <div class="project-preview">
+                    <div class="project-preview rag-architecture-preview" role="img" aria-label="RAG architecture: source documents are chunked, embedded, and stored in ChromaDB; each user question retrieves four chunks and sends them as context to a local Mistral model. Separate evaluation uses top-three retrieval and reports Hit at 3 and mean reciprocal rank.">
                         <div class="preview-top">
                             <span class="preview-dot"></span>
                             <span class="preview-dot"></span>
                             <span class="preview-dot"></span>
                         </div>
-                        <div class="preview-content">
-                            <div class="fake-title">Semantic RAG QA System</div>
-                            <div class="fake-search">Ask a question about your documents...</div>
-                            <div class="fake-blocks"><div></div><div></div><div></div></div>
-                            <div class="fake-answer">
-                                <span>AI</span>
-                                <div>Relevant information retrieved using semantic similarity.</div>
+                        <div class="rag-architecture-content">
+                            <div class="architecture-kicker">LOCAL SEMANTIC RAG ARCHITECTURE</div>
+                            <div class="architecture-stage">INDEX SOURCE DOCUMENTS</div>
+                            <div class="architecture-flow">
+                                <div class="architecture-node">
+                                    <strong>Source document</strong>
+                                    <small>speech.txt</small>
+                                </div>
+                                <span class="architecture-arrow" aria-hidden="true">↓</span>
+                                <div class="architecture-node">
+                                    <strong>Split and embed text</strong>
+                                    <small>RecursiveCharacterTextSplitter · MiniLM-L6-v2</small>
+                                </div>
+                                <span class="architecture-arrow" aria-hidden="true">↓</span>
+                                <div class="architecture-node">
+                                    <strong>Persist vector index</strong>
+                                    <small>ChromaDB</small>
+                                </div>
+                            </div>
+                            <div class="architecture-stage">ANSWER EACH QUESTION</div>
+                            <div class="architecture-flow">
+                                <div class="architecture-node">
+                                    <strong>User question</strong>
+                                    <small>Natural-language query</small>
+                                </div>
+                                <span class="architecture-arrow" aria-hidden="true">↓</span>
+                                <div class="architecture-node">
+                                    <strong>Similarity search</strong>
+                                    <small>ChromaDB retrieves top 4 chunks</small>
+                                </div>
+                                <span class="architecture-arrow" aria-hidden="true">↓</span>
+                                <div class="architecture-node">
+                                    <strong>Generate grounded answer</strong>
+                                    <small>Retrieved context → Ollama · Mistral 7B</small>
+                                </div>
+                            </div>
+                            <div class="architecture-evaluation">
+                                <strong>Separate retrieval evaluation</strong>
+                                <span>6 corpus documents · 25 questions · top 3 · Hit@3 · MRR</span>
                             </div>
                         </div>
                     </div>
 
                     <div class="project-description">
                         <p>
-                            A fully local retrieval-augmented generation system using LangChain, ChromaDB,
-                            and Hugging Face MiniLM embeddings for document-based question answering
-                            with zero external API dependency. Powered by Ollama (Mistral 7B) locally.
+                            A fully local Retrieval-Augmented Generation (RAG) system with no external API
+                            keys. It chunks source text, embeds it with
+                            <strong>sentence-transformers/all-MiniLM-L6-v2</strong>, stores vectors in
+                            ChromaDB, and passes the top four retrieved chunks to a local
+                            <strong>Ollama / Mistral 7B</strong> model for question answering.
+                        </p>
+                        <p>
+                            A separate evaluation module tests retrieval over six corpus documents and 25
+                            questions, using top-three results to calculate <strong>Hit@3</strong> and
+                            <strong>Mean Reciprocal Rank (MRR)</strong>.
                         </p>
                         <div class="project-tags">
                             <span>Python</span>
@@ -307,9 +340,9 @@
                             <span>RAG</span>
                         </div>
                         <div class="project-highlights">
-                            <div><strong>100+</strong><small>Document Chunks</small></div>
-                            <div><strong>Hit@K</strong><small>Retrieval Evaluation</small></div>
-                            <div><strong>MRR</strong><small>Retrieval Evaluation</small></div>
+                            <div><strong>Top 4</strong><small>Q&amp;A Retrieval</small></div>
+                            <div><strong>25</strong><small>Evaluation Questions</small></div>
+                            <div><strong>Hit@3</strong><small>+ MRR Evaluation</small></div>
                         </div>
                     </div>
                 </div>
