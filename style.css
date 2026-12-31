@@ -862,7 +862,6 @@ body::before {
 
 .python-symbol { color: #f1c94b; }
 .sql-symbol { color: #5da2ff; }
-.r-symbol { color: #68adff; }
 .ml-symbol { color: #ff9d52; }
 .tensorflow-symbol { color: #ff963e; }
 .pytorch-symbol { color: #ff7350; }
