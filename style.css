@@ -948,6 +948,10 @@ body::before {
         1px solid rgba(120, 130, 150, 0.1);
 }
 
+.brain-tumor-project-body {
+    grid-template-columns: minmax(0, 1fr);
+}
+
 
 /* =========================
    PROJECT PREVIEW
@@ -968,6 +972,8 @@ body::before {
 
 .project-image-gallery {
     display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 
     align-content: start;
 
@@ -1011,6 +1017,8 @@ body::before {
 }
 
 .project-image-credit {
+    grid-column: 1 / -1;
+
     margin: 0;
 
     color: #aeb5c2;
@@ -1838,6 +1846,10 @@ footer {
 
     .project-body {
         gap: 22px;
+    }
+
+    .brain-tumor-project-body .project-image-gallery {
+        grid-template-columns: 1fr;
     }
 
     .project-highlights {
